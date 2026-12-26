@@ -1,0 +1,8 @@
+services:
+  covid19:
+    build: .
+    image: covid19
+    pull_policy: never
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:80:8501"
